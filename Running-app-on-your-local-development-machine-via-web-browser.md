@@ -1,3 +1,5 @@
+# Warning: This is only for development purposes
+
 # How to run the app on your local development machine via web browser
 
 ### 1. Clone the repository on your local development machine
